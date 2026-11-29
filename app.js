@@ -240,7 +240,7 @@
       var email = form.email.value.trim(), password = form.password.value;
       var say = function (t, good) { status.className = "status" + (good ? " good" : ""); status.innerHTML = t; };
       if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { say("Check the email address."); form.email.focus(); return; }
-      if (password.length < 8) { say("Use a password with at least 8 characters."); form.password.focus(); return; }
+      if (password.length < 12) { say("Use at least 12 characters. A short phrase works well."); form.password.focus(); return; }
       if (!form.consent.checked) { say("Tick the box to confirm your age and the terms."); return; }
       btn.disabled = true;
       say("Creating your account…");
