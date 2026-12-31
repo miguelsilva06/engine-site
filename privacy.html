@@ -36,7 +36,7 @@
     <p><strong>Optional</strong> (the app works without each of these; you give them only if you want the feature):</p>
     <ul>
       <li><strong>Thresholds and tests:</strong> critical power, critical speed, CSS, heart-rate thresholds, lab tests.</li>
-      <li><strong>Training:</strong> sessions you log in the app (including strength sets and loads, exercises you create, routes and GPX files) and sessions imported from services you connect, with their heart-rate, power, speed and altitude series.</li>
+      <li><strong>Training:</strong> sessions you log in the app (including strength sets and loads, exercises you create, routes and GPX files) and sessions imported from services you connect, with their heart-rate, power, speed and altitude series. To estimate your aerodynamics we read the GPS track of up to six recent rides from intervals.icu, use it at that moment on our server and do not keep it.</li>
       <li><strong>Health and recovery:</strong> heart-rate variability, resting heart rate, sleep and workouts (with their heart rate, distance, power and active calories) read from Apple Health or Health Connect, only with the permissions you grant on your device; the same data and body weight received from a service you connect; and the weight you log in the app.</li>
       <li><strong>Places for routes and weather:</strong> the starting place you search for or pick when you plan a route or check the conditions. The app does not read your phone's location. Your saved places stay on your phone; the routes you save are stored in your account.</li>
       <li><strong>Nutrition:</strong> meals and foods you log, and your nutrition goal.</li>
@@ -95,7 +95,7 @@
       <li><strong>Anthropic</strong> (United States) — AI coach, automatic workout summaries, weekly review and attachments, as described in section 5; and the demo chat on this website (section 11). Standard contractual clauses.</li>
       <li><strong>OpenAI</strong> (United States) — the audio of voice notes, to transcribe them. Standard contractual clauses.</li>
       <!-- TO CONFIRM: that the Sentry project is in the EU (Germany) region. The DSN is not in the repository. -->
-      <li><strong>Sentry</strong> — crash, error and performance reports: technical details of the device and the app. Stored in the EU (Germany). By default no personal identifiers (name, email, IP address) are attached.</li>
+      <li><strong>Sentry</strong> — crash, error and performance reports: technical details of the device and the app. Stored in the EU (Germany). Each report carries your account identifier (a random code), so that we can find the problem; your name, email and IP address are not attached.</li>
       <li><strong>RevenueCat</strong> (United States) — subscription status: your account identifier and purchase history. Standard contractual clauses.</li>
       <li><strong>Apple App Store and Google Play</strong> — purchases and payment, as independent controllers.</li>
       <li><strong>Apple and Google</strong> — sign-in, only if you choose Sign in with Apple or Google, and delivery of push notifications to your device.</li>
@@ -118,7 +118,7 @@
       <li><strong>Inactive accounts:</strong> if an account is not used for 24 months, we warn you by email or push notification; if it is still not used 30 days after the warning, it is deleted.</li>
       <li><strong>Coach conversations:</strong> until you delete them or your account.</li>
       <li><strong>Launch email list (website form):</strong> 12 months after you sign up, or until you ask to be removed; removed when you delete your account.</li>
-      <li><strong>Reports of abusive content:</strong> 12 months after the report is made.</li>
+      <li><strong>Reports of abusive content or of a coach answer:</strong> 12 months after the report is made. When you report a coach answer, its text is sent to us with the report; the rest of the chat is not.</li>
       <li><strong>Record of your consents:</strong> while your account exists; deleted with it.</li>
       <li><strong>Purchase records:</strong> kept by Apple or Google under their own policies; our accounting records are kept for the period required by tax law.</li>
     </ul>
@@ -177,7 +177,7 @@
     <p><strong>Opcionais</strong> (a app funciona sem cada um deles; só os dás se quiseres a funcionalidade):</p>
     <ul>
       <li><strong>Limiares e testes:</strong> potência crítica, velocidade crítica, CSS, limiares de frequência cardíaca, testes de laboratório.</li>
-      <li><strong>Treino:</strong> sessões que registas na app (incluindo séries e cargas de força, exercícios que criares, rotas e ficheiros GPX) e sessões importadas dos serviços que ligares, com as respetivas séries de frequência cardíaca, potência, velocidade e altitude.</li>
+      <li><strong>Treino:</strong> sessões que registas na app (incluindo séries e cargas de força, exercícios que criares, rotas e ficheiros GPX) e sessões importadas dos serviços que ligares, com as respetivas séries de frequência cardíaca, potência, velocidade e altitude. Para estimar a tua aerodinâmica lemos do intervals.icu o percurso GPS de até seis voltas recentes de bicicleta, usamo-lo nesse momento no nosso servidor e não o guardamos.</li>
       <li><strong>Saúde e recuperação:</strong> variabilidade da frequência cardíaca, frequência cardíaca de repouso, sono e treinos (com a frequência cardíaca, distância, potência e calorias ativas) lidos do Apple Health ou do Health Connect, só com as permissões que deres no teu dispositivo; os mesmos dados e o peso recebidos de um serviço que ligares; e o peso que registas na app.</li>
       <li><strong>Sítios para rotas e meteorologia:</strong> o sítio de partida que procuras ou escolhes quando planeias uma rota ou vês as condições. A app não lê a localização do telemóvel. Os sítios guardados ficam no teu telemóvel; as rotas que guardas ficam na tua conta.</li>
       <li><strong>Nutrição:</strong> refeições e alimentos que registas, e o teu objetivo nutricional.</li>
@@ -236,7 +236,7 @@
       <li><strong>Anthropic</strong> (Estados Unidos) — coach de IA, resumos automáticos de treino, revisão semanal e anexos, como descrito na secção 5; e o chat de demonstração deste site (secção 11). Cláusulas contratuais-tipo.</li>
       <li><strong>OpenAI</strong> (Estados Unidos) — o áudio das notas de voz, para as transcrever. Cláusulas contratuais-tipo.</li>
       <!-- A CONFIRMAR: que o projeto Sentry está na região UE (Alemanha). O DSN não está no repositório. -->
-      <li><strong>Sentry</strong> — relatórios de falhas, erros e desempenho: dados técnicos do dispositivo e da app. Guardados na UE (Alemanha). Por omissão não são anexados identificadores pessoais (nome, email, endereço IP).</li>
+      <li><strong>Sentry</strong> — relatórios de falhas, erros e desempenho: dados técnicos do dispositivo e da app. Guardados na UE (Alemanha). Cada relatório leva o identificador da tua conta (um código aleatório), para conseguirmos encontrar o problema; o teu nome, email e endereço IP não são anexados.</li>
       <li><strong>RevenueCat</strong> (Estados Unidos) — estado da subscrição: o identificador da tua conta e o histórico de compras. Cláusulas contratuais-tipo.</li>
       <li><strong>Apple App Store e Google Play</strong> — compras e pagamento, como responsáveis autónomos.</li>
       <li><strong>Apple e Google</strong> — início de sessão, só se escolheres entrar com a Apple ou a Google, e entrega das notificações push no teu dispositivo.</li>
@@ -258,7 +258,7 @@
       <li><strong>Contas inativas:</strong> se uma conta não for usada durante 24 meses, avisamos-te por email ou notificação push; se continuar sem uso 30 dias depois do aviso, é eliminada.</li>
       <li><strong>Conversas com o coach:</strong> até as apagares ou eliminares a conta.</li>
       <li><strong>Lista de emails do lançamento (formulário do site):</strong> 12 meses depois de te inscreveres, ou até pedires para sair; removida quando eliminas a conta.</li>
-      <li><strong>Denúncias de conteúdo abusivo:</strong> 12 meses depois de a denúncia ser feita.</li>
+      <li><strong>Denúncias de conteúdo abusivo ou de uma resposta do coach:</strong> 12 meses depois de a denúncia ser feita. Quando denuncias uma resposta do coach, o texto dela é-nos enviado com a denúncia; o resto da conversa não.</li>
       <li><strong>Registo dos teus consentimentos:</strong> enquanto a conta existir; é apagado com ela.</li>
       <li><strong>Registos de compra:</strong> guardados pela Apple ou pela Google segundo as suas políticas; os nossos registos contabilísticos ficam guardados pelo prazo exigido pela lei fiscal.</li>
     </ul>
